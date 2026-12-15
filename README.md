@@ -32,8 +32,7 @@ This is an independent portfolio project built on real operational data from the
 | Key fields | Visit identifiers, server timestamps, page names, product IDs, visitor operating systems, product specifications, and measured battery/speed scores |
 | Cleaning | Used server-received timestamps instead of device clocks (which contained errors), extracted product IDs and operating systems from nested event records, and counted repeated comparisons of the same laptop within one visit only once |
 
-## Approach (in plain English)
-
+## Approach
 I collected raw website activity and product specification tables into a central cloud database and standardized the timestamps and product names. I then separated casual product-page views from active product comparisons so that a visitor clicking "compare" multiple times in one visit is not double-counted. Finally, I combined each product's recent popularity, month-over-month view growth, and share of missing specifications into a single priority score from 0 to 1.
 
 <details>
